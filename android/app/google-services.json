@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "391491904334",
+    "project_id": "truechit-572c2",
+    "storage_bucket": "truechit-572c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:391491904334:android:ab298092e9874e8fd1b41f",
+        "android_client_info": {
+          "package_name": "com.truechit.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf_0cmtASazQuaR0N5v64anPSLZ_Yji8A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
